@@ -1,6 +1,6 @@
 # Fernando Alberca Palacios
 
-**Fernando Enrique Alberca Palacios** · Licenciado en Administración por la Universidad Privada Antenor Orrego (UPAO).
+**Emprendedor digital** · Fernando Enrique Alberca Palacios · Licenciado en Administración por la Universidad Privada Antenor Orrego (UPAO).
 
 Fundador de empresas de tecnología y servicios digitales en el Perú. Construyo productos que resuelven problemas concretos de negocios, docentes y emprendedores.
 
